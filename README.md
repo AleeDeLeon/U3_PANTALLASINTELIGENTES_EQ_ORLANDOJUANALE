@@ -1,1 +1,1 @@
-# U3_PANTALLASINTELIGENTES_EQ_ORLANDOJUANALE
+Caso de estudio: SmartDisplay Info Board
